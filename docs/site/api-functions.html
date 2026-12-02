@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Functions, CSSRule and constants · HTMLLib</title>
+<meta name="description" content="The helper functions, the CSSRule class and the constants.">
+<link rel="stylesheet" href="assets/style.css">
+<script>window.SITE_ROOT="";</script>
+<script src="assets/search-index.js"></script>
+<script src="assets/site.js"></script>
+</head>
+<body>
+<header class="topbar">
+	<button class="iconbtn" id="menu" aria-label="Menu">☰</button>
+	<a class="brand" href="index.html"><span class="logo">H</span>HTMLLib<small>HTML5 and CSS3 for Ring</small></a>
+	<span class="spacer"></span>
+	<div class="search">
+		<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="9" r="6"/><path d="M14 14l4 4"/></svg>
+		<input id="q" type="search" placeholder="Search the docs  ( / )" autocomplete="off">
+		<div class="results" id="results"></div>
+	</div>
+	<button class="iconbtn" id="theme" aria-label="Theme">☾</button>
+</header>
+<nav class="sidebar">
+<h4>Start</h4>
+<a href="index.html">Overview</a>
+<a href="getting-started.html">Getting started</a>
+<a href="samples.html">Samples</a>
+<h4>API reference</h4>
+<a href="api-functions.html" class="cur">Functions, CSSRule and constants</a>
+<a href="api-page.html">HTMLWriter: page, text and forms</a>
+<a href="api-components.html">HTMLWriter: components and JavaScript</a>
+<a href="api-bootstrap.html">HTMLWriter: Bootstrap and themes</a>
+<a href="api-three.html">HTMLWriter: Three.js and output</a>
+</nav>
+<main>
+<article>
+<h1>Functions, CSSRule and constants</h1><p class="lead">The helper functions, the CSSRule class and the constants.</p>
+<h2 id="functions">Functions<a class="anchor" href="#functions">#</a></h2>
+<div class="tablewrap"><table><thead><tr><th>Function</th><th>Description</th></tr></thead><tbody><tr><td><code>quickHTML(cFileName, cTitle, aItems)</code></td><td>Create and save a page from a list of items; returns the <code>HTMLWriter</code> object</td></tr><tr><td><code>htmlEscape(cText)</code></td><td>Escape <code>&amp;</code>, <code>&lt;</code>, <code>&gt;</code>, <code>"</code> and <code>'</code></td></tr><tr><td><code>htmlBuildAttrs(aAttrs)</code></td><td>Build an attribute string from <code>[name, value]</code> pairs</td></tr><tr><td><code>htmlBuildStyle(aStyles)</code></td><td>Build an inline style string from <code>[property, value]</code> pairs</td></tr><tr><td><code>htmlCamelToKebab(cText)</code></td><td>Convert <code>backgroundColor</code> to <code>background-color</code></td></tr><tr><td><code>htmlGetOpt(aOptions, cKey, xDefault)</code></td><td>Get an option value (case-insensitive key), or the default</td></tr></tbody></table></div>
+<p><code>quickHTML()</code> item types: <code>h</code>/<code>heading</code> (<code>:level</code>, <code>:text</code>), <code>p</code>/<code>paragraph</code> (<code>:text</code>), <code>table</code> (<code>:data</code>), <code>ul</code>/<code>list</code> and <code>ol</code>/<code>orderedlist</code> (<code>:items</code>), <code>img</code>/<code>image</code> (<code>:src</code>, <code>:alt</code>), <code>a</code>/<code>link</code> (<code>:text</code>, <code>:href</code>), <code>hr</code>, <code>raw</code>/<code>html</code> (<code>:html</code>), <code>code</code> (<code>:code</code>, <code>:language</code>).</p>
+<h2 id="cssrule-class">CSSRule Class<a class="anchor" href="#cssrule-class">#</a></h2>
+<div class="tablewrap"><table><thead><tr><th>Method</th><th>Description</th></tr></thead><tbody><tr><td><code>selector(cSel)</code></td><td>Set the selector</td></tr><tr><td><code>prop(cName, cValue)</code></td><td>Add a property</td></tr><tr><td><code>render()</code></td><td>Return the rule as a CSS string</td></tr></tbody></table></div>
+<h2 id="constants">Constants<a class="anchor" href="#constants">#</a></h2>
+<p>Defined in <code>globals.ring</code>: heading levels (<code>HTML_H1</code> .. <code>HTML_H6</code>), alignment (<code>HTML_ALIGN_*</code>), input types (<code>HTML_INPUT_*</code>), display modes (<code>HTML_DISPLAY_*</code>), flex direction and alignment (<code>HTML_FLEX_*</code>, <code>HTML_JUSTIFY_*</code>, <code>HTML_ALIGN_ITEMS_*</code>), position (<code>HTML_POS_*</code>), overflow (<code>HTML_OVERFLOW_*</code>), font weights (<code>HTML_FONT_*</code>), border styles (<code>HTML_BORDER_*</code>), direction (<code>HTML_DIR_LTR</code>, <code>HTML_DIR_RTL</code>), link targets (<code>HTML_TARGET_*</code>) and button types (<code>HTML_BTN_*</code>).</p>
+<div class="pager"><a href="samples.html"><small>Previous</small>Samples</a><a class="next" href="api-page.html"><small>Next</small>HTMLWriter: page, text and forms</a></div>
+<footer class="site">HTMLLib - HTML5 and CSS3 for Ring, made with ringdoc.</footer>
+</article>
+<aside class="toc" id="toc"></aside>
+</main>
+</body>
+</html>

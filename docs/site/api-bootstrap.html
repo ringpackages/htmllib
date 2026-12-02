@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HTMLWriter: Bootstrap and themes · HTMLLib</title>
+<meta name="description" content="Bootstrap 5, icons, code highlighting, themes and landing pages.">
+<link rel="stylesheet" href="assets/style.css">
+<script>window.SITE_ROOT="";</script>
+<script src="assets/search-index.js"></script>
+<script src="assets/site.js"></script>
+</head>
+<body>
+<header class="topbar">
+	<button class="iconbtn" id="menu" aria-label="Menu">☰</button>
+	<a class="brand" href="index.html"><span class="logo">H</span>HTMLLib<small>HTML5 and CSS3 for Ring</small></a>
+	<span class="spacer"></span>
+	<div class="search">
+		<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="9" r="6"/><path d="M14 14l4 4"/></svg>
+		<input id="q" type="search" placeholder="Search the docs  ( / )" autocomplete="off">
+		<div class="results" id="results"></div>
+	</div>
+	<button class="iconbtn" id="theme" aria-label="Theme">☾</button>
+</header>
+<nav class="sidebar">
+<h4>Start</h4>
+<a href="index.html">Overview</a>
+<a href="getting-started.html">Getting started</a>
+<a href="samples.html">Samples</a>
+<h4>API reference</h4>
+<a href="api-functions.html">Functions, CSSRule and constants</a>
+<a href="api-page.html">HTMLWriter: page, text and forms</a>
+<a href="api-components.html">HTMLWriter: components and JavaScript</a>
+<a href="api-bootstrap.html" class="cur">HTMLWriter: Bootstrap and themes</a>
+<a href="api-three.html">HTMLWriter: Three.js and output</a>
+</nav>
+<main>
+<article>
+<h1>HTMLWriter: Bootstrap and themes</h1><p class="lead">Bootstrap 5, icons, code highlighting, themes and landing pages.</p>
+<h3 id="bootstrap-icons-and-code-highlighting">Bootstrap, Icons and Code Highlighting<a class="anchor" href="#bootstrap-icons-and-code-highlighting">#</a></h3>
+<div class="tablewrap"><table><thead><tr><th>Method</th><th>Description</th></tr></thead><tbody><tr><td><code>enableBootstrap()</code> / <code>enableBootstrapVersion(cVer)</code></td><td>Bootstrap 5 (CSS and JS)</td></tr><tr><td><code>enableBootstrapIcons()</code> / <code>enableFontAwesome()</code> / <code>enableFontAwesomeVersion(cVer)</code></td><td>Icon fonts</td></tr><tr><td><code>enableHighlightJS()</code> / <code>enableHighlightTheme(cThemeName)</code></td><td>Highlight.js</td></tr><tr><td><code>bsOpenContainer(cType)</code>, <code>bsOpenRow(cExtraClass)</code>, <code>bsOpenCol(cColClass)</code> and their <code>bsClose*()</code> methods</td><td>Grid system</td></tr><tr><td><code>bsNavbar(cBrand, cBrandHref, aItems, cColorScheme)</code></td><td>Responsive navbar from <code>[text, href, lActive]</code> items</td></tr><tr><td><code>bsCard(cTitle, cBody, aOptions)</code> / <code>bsCardRaw(...)</code></td><td>Card</td></tr><tr><td><code>bsAlert(cMessage, cType, lDismissible)</code></td><td>Alert</td></tr><tr><td><code>bsButton</code>, <code>bsLinkButton</code>, <code>bsOutlineButton</code></td><td>Buttons</td></tr><tr><td><code>bsBadge(cText, cType)</code></td><td>Badge</td></tr><tr><td><code>bsTable(aData, aOptions)</code></td><td>Table</td></tr><tr><td><code>bsAccordion(cID, aItems)</code></td><td>Accordion</td></tr><tr><td><code>bsModal(cID, cTitle, cBodyHtml, aOptions)</code> / <code>bsModalButton(...)</code></td><td>Modal</td></tr><tr><td><code>bsProgress(nPercent, cType, lStriped, lAnimated)</code> / <code>bsSpinner(cType, cVariant)</code></td><td>Progress and spinner</td></tr><tr><td><code>bsBreadcrumb(aItems)</code> / <code>bsPagination(...)</code> / <code>bsListGroup(aItems, aOptions)</code></td><td>Navigation and lists</td></tr><tr><td><code>bsFormGroup</code>, <code>bsFormSelect</code>, <code>bsFormTextarea</code></td><td>Form controls</td></tr><tr><td><code>bsCarousel(cID, aSlides)</code> / <code>bsToast(cTitle, cMessage, cTime)</code></td><td>Carousel and toast</td></tr><tr><td><code>bsIcon(cName)</code> / <code>faIcon(cName, cStyle)</code> / <code>bsIconText(cIconName, cText)</code></td><td>Return icon HTML</td></tr></tbody></table></div>
+<h3 id="themes-and-landing-pages">Themes and Landing Pages<a class="anchor" href="#themes-and-landing-pages">#</a></h3>
+<div class="tablewrap"><table><thead><tr><th>Method</th><th>Description</th></tr></thead><tbody><tr><td><code>setTheme(cThemeName)</code></td><td>"professional", "elegant", "modern", "dark", "nature" or "arabic"</td></tr><tr><td><code>addHero(cTitle, cSubtitle, cCTAText, cCTAHref, aOptions)</code></td><td>Hero section</td></tr><tr><td><code>addFeatureGrid(aFeatures, nColumns)</code></td><td>Feature grid</td></tr><tr><td><code>addStatsBar(aStats, aOptions)</code></td><td>Statistics bar</td></tr><tr><td><code>addTimeline(aEvents)</code></td><td>Timeline</td></tr><tr><td><code>addPricingTable(aPlans)</code></td><td>Pricing table</td></tr><tr><td><code>addTestimonial(cQuote, cAuthorName, cAuthorTitle, cAvatarURL)</code></td><td>Testimonial</td></tr><tr><td><code>addGallery(aImages, nColumns)</code></td><td>Image gallery</td></tr><tr><td><code>addTableOfContents(cTitle, aItems)</code></td><td>Table of contents</td></tr><tr><td><code>addSocialLinks(aLinks, aOptions)</code> / <code>addPageFooter(cText, aLinks, aOptions)</code></td><td>Footer helpers</td></tr><tr><td><code>addPrintStyles()</code>, <code>enableSmoothScroll()</code>, <code>addBackToTop()</code></td><td>Page helpers</td></tr></tbody></table></div>
+<div class="pager"><a href="api-components.html"><small>Previous</small>HTMLWriter: components and JavaScript</a><a class="next" href="api-three.html"><small>Next</small>HTMLWriter: Three.js and output</a></div>
+<footer class="site">HTMLLib - HTML5 and CSS3 for Ring, made with ringdoc.</footer>
+</article>
+<aside class="toc" id="toc"></aside>
+</main>
+</body>
+</html>

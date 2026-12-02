@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Getting started · HTMLLib</title>
+<meta name="description" content="Install the package, write the first pages and learn the conventions.">
+<link rel="stylesheet" href="assets/style.css">
+<script>window.SITE_ROOT="";</script>
+<script src="assets/search-index.js"></script>
+<script src="assets/site.js"></script>
+</head>
+<body>
+<header class="topbar">
+	<button class="iconbtn" id="menu" aria-label="Menu">☰</button>
+	<a class="brand" href="index.html"><span class="logo">H</span>HTMLLib<small>HTML5 and CSS3 for Ring</small></a>
+	<span class="spacer"></span>
+	<div class="search">
+		<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="9" r="6"/><path d="M14 14l4 4"/></svg>
+		<input id="q" type="search" placeholder="Search the docs  ( / )" autocomplete="off">
+		<div class="results" id="results"></div>
+	</div>
+	<button class="iconbtn" id="theme" aria-label="Theme">☾</button>
+</header>
+<nav class="sidebar">
+<h4>Start</h4>
+<a href="index.html">Overview</a>
+<a href="getting-started.html" class="cur">Getting started</a>
+<a href="samples.html">Samples</a>
+<h4>API reference</h4>
+<a href="api-functions.html">Functions, CSSRule and constants</a>
+<a href="api-page.html">HTMLWriter: page, text and forms</a>
+<a href="api-components.html">HTMLWriter: components and JavaScript</a>
+<a href="api-bootstrap.html">HTMLWriter: Bootstrap and themes</a>
+<a href="api-three.html">HTMLWriter: Three.js and output</a>
+</nav>
+<main>
+<article>
+<h1>Getting started</h1><p class="lead">Install the package, write the first pages and learn the conventions.</p>
+<h2 id="install">Install<a class="anchor" href="#install">#</a></h2>
+<p>Install the package with <strong>RingPM</strong>, the Ring package manager, in one step:</p>
+<div class="code"><div class="bar"><span class="dots"><i></i><i></i><i></i></span><span>Shell</span><button class="copy" type="button">Copy</button></div><pre><code>ringpm install htmllib from ringpackages</code></pre></div>
+<h2 id="screen-shot">Screen shot<a class="anchor" href="#screen-shot">#</a></h2>
+<figure class="shot"><img src="img/htmllib_shot1.png" alt="Screen Shot 1" loading="lazy"><figcaption>Screen Shot 1</figcaption></figure>
+<h2 id="quick-start">Quick start<a class="anchor" href="#quick-start">#</a></h2>
+<h2 id="simple-page">Simple Page<a class="anchor" href="#simple-page">#</a></h2>
+<div class="code"><div class="bar"><span class="dots"><i></i><i></i><i></i></span><span>Ring</span><button class="copy" type="button">Copy</button></div><pre><code><span class="k">load</span> <span class="s">"htmllib.ring"</span>
+
+oHTML = <span class="k">new</span> <span class="t">HTMLWriter</span>
+oHTML.<span class="f">setTitle</span>(<span class="s">"My Page"</span>)
+oHTML.<span class="f">addHeading</span>(<span class="n">1</span>, <span class="s">"Hello World"</span>)
+oHTML.<span class="f">addParagraph</span>(<span class="s">"This is a paragraph."</span>)
+oHTML.<span class="f">save</span>(<span class="s">"page.html"</span>)</code></pre></div>
+<h2 id="bootstrap-page">Bootstrap Page<a class="anchor" href="#bootstrap-page">#</a></h2>
+<div class="code"><div class="bar"><span class="dots"><i></i><i></i><i></i></span><span>Ring</span><button class="copy" type="button">Copy</button></div><pre><code><span class="k">load</span> <span class="s">"htmllib.ring"</span>
+
+oHTML = <span class="k">new</span> <span class="t">HTMLWriter</span>
+oHTML.<span class="f">setTitle</span>(<span class="s">"My Site"</span>)
+oHTML.<span class="f">enableBootstrap</span>()
+oHTML.<span class="f">bsNavbar</span>(<span class="s">"Brand"</span>, <span class="s">"/"</span>, [[<span class="s">"Home"</span>, <span class="s">"/"</span>, <span class="k">true</span>], [<span class="s">"About"</span>, <span class="s">"#about"</span>, <span class="k">false</span>]], <span class="s">"dark"</span>)
+oHTML.<span class="f">bsOpenContainer</span>(<span class="s">""</span>)
+oHTML.<span class="f">bsAlert</span>(<span class="s">"Welcome to HTMLLib!"</span>, <span class="s">"success"</span>, <span class="k">true</span>)
+oHTML.<span class="f">bsCloseContainer</span>()
+oHTML.<span class="f">save</span>(<span class="s">"site.html"</span>)</code></pre></div>
+<h2 id="themed-page">Themed Page<a class="anchor" href="#themed-page">#</a></h2>
+<div class="code"><div class="bar"><span class="dots"><i></i><i></i><i></i></span><span>Ring</span><button class="copy" type="button">Copy</button></div><pre><code><span class="k">load</span> <span class="s">"htmllib.ring"</span>
+
+oHTML = <span class="k">new</span> <span class="t">HTMLWriter</span>
+oHTML.<span class="f">setTitle</span>(<span class="s">"Themed Page"</span>)
+oHTML.<span class="f">setTheme</span>(<span class="s">"dark"</span>)
+oHTML.<span class="f">addHeading</span>(<span class="n">1</span>, <span class="s">"Dark Theme"</span>)
+oHTML.<span class="f">addTable</span>([
+	[<span class="s">"Language"</span>, <span class="s">"Year"</span>],
+	[<span class="s">"Ring"</span>, <span class="s">"2016"</span>]
+])
+oHTML.<span class="f">save</span>(<span class="s">"themed.html"</span>)</code></pre></div>
+<h2 id="3d-scene">3D Scene<a class="anchor" href="#3d-scene">#</a></h2>
+<div class="code"><div class="bar"><span class="dots"><i></i><i></i><i></i></span><span>Ring</span><button class="copy" type="button">Copy</button></div><pre><code><span class="k">load</span> <span class="s">"htmllib.ring"</span>
+
+oHTML = <span class="k">new</span> <span class="t">HTMLWriter</span>
+oHTML.<span class="f">setTitle</span>(<span class="s">"Hello 3D"</span>)
+oHTML.<span class="f">enableThreeJS</span>()
+oHTML.<span class="f">addCSSRule</span>(<span class="s">"body"</span>, [[<span class="s">"margin"</span>, <span class="s">"0"</span>], [<span class="s">"overflow"</span>, <span class="s">"hidden"</span>]])
+oHTML.<span class="f">threeJSScene</span>(<span class="s">"scene"</span>, [:fullscreen = <span class="k">true</span>, :bg = <span class="s">"0x1a1a2e"</span>, :camZ = <span class="s">"5"</span>])
+oHTML.<span class="f">threeJSAmbientLight</span>(<span class="s">"scene"</span>, [:intensity = <span class="s">"0.5"</span>])
+oHTML.<span class="f">threeJSDirectionalLight</span>(<span class="s">"scene"</span>, <span class="s">"sun"</span>, [:x = <span class="s">"5"</span>, :y = <span class="s">"5"</span>, :z = <span class="s">"5"</span>])
+oHTML.<span class="f">threeJSBox</span>(<span class="s">"scene"</span>, <span class="s">"cube"</span>, [:color = <span class="s">"0x3498db"</span>])
+oHTML.<span class="f">threeJSAutoRotate</span>(<span class="s">"scene"</span>, <span class="s">"cube"</span>, [:speedY = <span class="s">"1"</span>])
+oHTML.<span class="f">threeJSAnimate</span>(<span class="s">"scene"</span>)
+oHTML.<span class="f">save</span>(<span class="s">"hello3d.html"</span>)</code></pre></div>
+<h2 id="quick-function">Quick Function<a class="anchor" href="#quick-function">#</a></h2>
+<div class="code"><div class="bar"><span class="dots"><i></i><i></i><i></i></span><span>Ring</span><button class="copy" type="button">Copy</button></div><pre><code><span class="k">load</span> <span class="s">"htmllib.ring"</span>
+
+quickHTML(<span class="s">"quick.html"</span>, <span class="s">"Quick Document"</span>, [
+	[:type = <span class="s">"h"</span>, :level = <span class="n">1</span>, :text = <span class="s">"Quick HTML"</span>],
+	[:type = <span class="s">"p"</span>, :text = <span class="s">"Created using quickHTML()"</span>],
+	[:type = <span class="s">"ul"</span>, :items = [<span class="s">"One"</span>, <span class="s">"Two"</span>, <span class="s">"Three"</span>]]
+])</code></pre></div>
+<h2 id="conventions">Conventions<a class="anchor" href="#conventions">#</a></h2>
+<ul><li>Attribute lists are lists of <code>[name, value]</code> pairs, so both <code>[:class = "box", :id = "main"]</code> and <code>[["class", "box"], ["id", "main"]]</code> work. Attributes with empty or non-string values are skipped.</li><li>Option lists use hash keys, for example <code>[:color = "0xff0000", :x = "2"]</code>. Ring stores hash keys in lower case, so <code>:camZ</code> and <code>:camz</code> are the same option (if you build the list as <code>[key, value]</code> pairs, write the keys in lower case).</li><li>CSS properties are lists of <code>[property, value]</code> pairs written in kebab-case: <code>addCSSRule("body", [["background-color", "#fff"]])</code>. Do not use <code>[:backgroundColor = "#fff"]</code>, because Ring lowercases hash keys.</li><li>Methods that take plain text escape it (<code>htmlEscape()</code>); methods ending with <code>Raw</code> insert HTML as is.</li><li>Building methods return <code>self</code>, so they can be chained. Most <code>threeJS*</code> methods that return JavaScript code (for example <code>threeJSApplyForce()</code>) are meant to be used inside other JavaScript strings.</li></ul>
+<div class="pager"><a href="index.html"><small>Previous</small>Overview</a><a class="next" href="samples.html"><small>Next</small>Samples</a></div>
+<footer class="site">HTMLLib - HTML5 and CSS3 for Ring, made with ringdoc.</footer>
+</article>
+<aside class="toc" id="toc"></aside>
+</main>
+</body>
+</html>

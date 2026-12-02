@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HTMLWriter: page, text and forms · HTMLLib</title>
+<meta name="description" content="Document settings, CSS and scripts, text, lists, tables, forms and containers.">
+<link rel="stylesheet" href="assets/style.css">
+<script>window.SITE_ROOT="";</script>
+<script src="assets/search-index.js"></script>
+<script src="assets/site.js"></script>
+</head>
+<body>
+<header class="topbar">
+	<button class="iconbtn" id="menu" aria-label="Menu">☰</button>
+	<a class="brand" href="index.html"><span class="logo">H</span>HTMLLib<small>HTML5 and CSS3 for Ring</small></a>
+	<span class="spacer"></span>
+	<div class="search">
+		<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="9" r="6"/><path d="M14 14l4 4"/></svg>
+		<input id="q" type="search" placeholder="Search the docs  ( / )" autocomplete="off">
+		<div class="results" id="results"></div>
+	</div>
+	<button class="iconbtn" id="theme" aria-label="Theme">☾</button>
+</header>
+<nav class="sidebar">
+<h4>Start</h4>
+<a href="index.html">Overview</a>
+<a href="getting-started.html">Getting started</a>
+<a href="samples.html">Samples</a>
+<h4>API reference</h4>
+<a href="api-functions.html">Functions, CSSRule and constants</a>
+<a href="api-page.html" class="cur">HTMLWriter: page, text and forms</a>
+<a href="api-components.html">HTMLWriter: components and JavaScript</a>
+<a href="api-bootstrap.html">HTMLWriter: Bootstrap and themes</a>
+<a href="api-three.html">HTMLWriter: Three.js and output</a>
+</nav>
+<main>
+<article>
+<h1>HTMLWriter: page, text and forms</h1><p class="lead">Document settings, CSS and scripts, text, lists, tables, forms and containers.</p>
+<h2 id="htmlwriter-class">HTMLWriter class<a class="anchor" href="#htmlwriter-class">#</a></h2>
+<p>The options supported by each method are documented in the comments above the method in <code>htmlwriter.ring</code>, and the samples show them in use.</p>
+<h3 id="document-settings">Document Settings<a class="anchor" href="#document-settings">#</a></h3>
+<div class="tablewrap"><table><thead><tr><th>Method</th><th>Description</th></tr></thead><tbody><tr><td><code>setTitle(cTitle)</code></td><td>Page title (default: "Untitled")</td></tr><tr><td><code>setLang(cLang)</code></td><td><code>&lt;html lang&gt;</code> (default: "en")</td></tr><tr><td><code>setDirection(cDir)</code></td><td><code>&lt;html dir&gt;</code> ("ltr" or "rtl")</td></tr><tr><td><code>setCharset(cCharset)</code></td><td>Charset (default: "UTF-8")</td></tr><tr><td><code>setDescription(cDesc)</code> / <code>setKeywords(cKeywords)</code> / <code>setAuthor(cAuthor)</code></td><td>SEO meta tags</td></tr><tr><td><code>setViewport(cViewport)</code></td><td>Viewport meta tag</td></tr><tr><td><code>setFavicon(cURL)</code> / <code>setCanonicalURL(cURL)</code></td><td>Favicon and canonical links</td></tr><tr><td><code>addMeta(cName, cContent)</code></td><td>Custom meta tag</td></tr><tr><td><code>addOpenGraph(cProperty, cContent)</code></td><td>Open Graph meta tag</td></tr><tr><td><code>setBodyAttr(cName, cValue)</code></td><td>Attribute on <code>&lt;body&gt;</code></td></tr><tr><td><code>setMinified(lFlag)</code></td><td>Store the minified flag (reserved; the output is not changed)</td></tr></tbody></table></div>
+<h3 id="external-resources-css-and-scripts">External Resources, CSS and Scripts<a class="anchor" href="#external-resources-css-and-scripts">#</a></h3>
+<div class="tablewrap"><table><thead><tr><th>Method</th><th>Description</th></tr></thead><tbody><tr><td><code>addStylesheet(cHref)</code> / <code>addStylesheetMedia(cHref, cMedia)</code></td><td>Link a stylesheet</td></tr><tr><td><code>addGoogleFont(cFontName)</code></td><td>Link a Google font</td></tr><tr><td><code>addScript(cSrc)</code></td><td>External script (before <code>&lt;/body&gt;</code>)</td></tr><tr><td><code>addCSSRule(cSelector, aProps)</code></td><td>CSS rule from <code>[property, value]</code> pairs</td></tr><tr><td><code>addRawCSS(cCSS)</code></td><td>Raw CSS</td></tr><tr><td><code>addCSSVariable(cName, cValue)</code></td><td>CSS custom property (<code>--name</code>) in <code>:root</code></td></tr><tr><td><code>addMediaQuery(cQuery, cRules)</code> / <code>addBreakpoint(cMaxWidth, cRules)</code></td><td>Media queries</td></tr><tr><td><code>addKeyframes(cName, cFrames)</code></td><td>Keyframe animation</td></tr><tr><td><code>addHeadScript(cJS)</code> / <code>addBodyScript(cJS)</code></td><td>JavaScript in <code>&lt;head&gt;</code> or before <code>&lt;/body&gt;</code></td></tr></tbody></table></div>
+<h3 id="text-links-and-media">Text, Links and Media<a class="anchor" href="#text-links-and-media">#</a></h3>
+<div class="tablewrap"><table><thead><tr><th>Method</th><th>Description</th></tr></thead><tbody><tr><td><code>addRawHTML(cHTML)</code></td><td>Insert HTML as is</td></tr><tr><td><code>addHeading(nLevel, cText)</code></td><td><code>&lt;h1&gt;</code>..<code>&lt;h6&gt;</code> (also <code>addHeadingStyled</code>, <code>addHeadingRaw</code>, <code>addHeadingRawStyled</code>)</td></tr><tr><td><code>addParagraph(cText)</code></td><td><code>&lt;p&gt;</code> (also <code>addParagraphStyled</code>, <code>addParagraphRaw</code>, <code>addParagraphRawStyled</code>)</td></tr><tr><td><code>addSpan(cText, aAttrs)</code> / <code>addSpanRaw(cHTML, aAttrs)</code></td><td><code>&lt;span&gt;</code></td></tr><tr><td><code>addBold</code>, <code>addItalic</code>, <code>addUnderline</code>, <code>addStrikethrough</code>, <code>addSmall</code>, <code>addMark</code>, <code>addSubscript</code>, <code>addSuperscript</code></td><td>Inline formatting (take <code>cText</code>)</td></tr><tr><td><code>addAbbr(cText, cTitle)</code></td><td>Abbreviation</td></tr><tr><td><code>addBlockquote(cText)</code> / <code>addBlockquoteStyled(cText, aAttrs)</code></td><td>Block quote</td></tr><tr><td><code>addPre(cText)</code> / <code>addCode(cText)</code></td><td>Preformatted text and inline code</td></tr><tr><td><code>addCodeBlock(cCode, cLanguage)</code> / <code>addCodeBlockStyled(...)</code></td><td>Code block with a <code>language-*</code> class</td></tr><tr><td><code>addText(cText, cColor, cFontSize, cFontWeight)</code></td><td>Styled text span</td></tr><tr><td><code>addBreak()</code> / <code>addHR()</code> / <code>addHRStyled(aAttrs)</code></td><td>Line break and horizontal rule</td></tr><tr><td><code>addLink(cText, cHref)</code></td><td>Link (also <code>addLinkStyled</code>, <code>addLinkNewTab</code>, <code>addLinkRaw</code>)</td></tr><tr><td><code>addAnchor(cID)</code></td><td>Bookmark target</td></tr><tr><td><code>addImage(cSrc, cAlt)</code></td><td>Image (also <code>addImageStyled</code>, <code>addImageSized</code>, <code>addResponsiveImage</code>, <code>addLazyImage</code>)</td></tr><tr><td><code>addFigure(cImgSrc, cImgAlt, cCaption)</code> / <code>addFigureStyled(...)</code></td><td>Figure with caption</td></tr><tr><td><code>addVideo</code>, <code>addVideoControls</code>, <code>addAudio</code>, <code>addAudioControls</code>, <code>addIframe</code>, <code>addIframeStyled</code></td><td>Media elements</td></tr></tbody></table></div>
+<h3 id="lists-and-tables">Lists and Tables<a class="anchor" href="#lists-and-tables">#</a></h3>
+<div class="tablewrap"><table><thead><tr><th>Method</th><th>Description</th></tr></thead><tbody><tr><td><code>addList(aItems)</code> / <code>addListStyled(aItems, aAttrs)</code></td><td>Unordered list</td></tr><tr><td><code>addOrderedList(aItems)</code> / <code>addOrderedListStyled(aItems, aAttrs)</code></td><td>Ordered list</td></tr><tr><td><code>addListRaw(aItems)</code></td><td>List with HTML items</td></tr><tr><td><code>addDefList(aItems)</code></td><td>Definition list from <code>[term, definition]</code> pairs</td></tr><tr><td><code>addTable(aData)</code></td><td>Table from a 2D list (the first row is the header)</td></tr><tr><td><code>addTableStyled(aData, aOptions)</code></td><td>Options: <code>:class</code>, <code>:id</code>, <code>:border</code>, <code>:striped</code>, <code>:hover</code>, <code>:responsive</code>, <code>:caption</code></td></tr><tr><td><code>addTableRaw(cHTML)</code></td><td>Raw table HTML</td></tr></tbody></table></div>
+<h3 id="forms">Forms<a class="anchor" href="#forms">#</a></h3>
+<div class="tablewrap"><table><thead><tr><th>Method</th><th>Description</th></tr></thead><tbody><tr><td><code>openForm(cAction, cMethod)</code> / <code>openFormStyled(...)</code> / <code>closeForm()</code></td><td>Form element</td></tr><tr><td><code>addInput(cLabel, cType, cName, aAttrs)</code> / <code>addInputField(cLabel, cType, cName)</code></td><td>Labeled input</td></tr><tr><td><code>addTextarea(cLabel, cName, nRows, nCols)</code> / <code>addTextareaStyled(...)</code></td><td>Text area</td></tr><tr><td><code>addSelect(cLabel, cName, aOptions)</code> / <code>addSelectStyled(...)</code></td><td>Select from <code>[value, label]</code> pairs</td></tr><tr><td><code>addCheckbox(cLabel, cName, cValue, lChecked)</code> / <code>addRadio(...)</code></td><td>Checkbox and radio button</td></tr><tr><td><code>openFieldset(cLegend)</code> / <code>closeFieldset()</code></td><td>Fieldset</td></tr><tr><td><code>addButton(cText, cType)</code> / <code>addButtonStyled(cText, cType, aAttrs)</code></td><td>Button</td></tr></tbody></table></div>
+<h3 id="containers-and-layout">Containers and Layout<a class="anchor" href="#containers-and-layout">#</a></h3>
+<div class="tablewrap"><table><thead><tr><th>Method</th><th>Description</th></tr></thead><tbody><tr><td><code>openDiv</code> / <code>openSection</code> / <code>openArticle</code> / <code>openAside</code> / <code>openMain</code> / <code>openHeader</code> / <code>openFooter</code> / <code>openNav</code> (<code>aAttrs</code>)</td><td>Open a container (close with the matching <code>close*()</code> method)</td></tr><tr><td><code>openTag(cTag, aAttrs)</code> / <code>closeTag(cTag)</code> / <code>addSelfClosingTag(cTag, aAttrs)</code></td><td>Any tag</td></tr><tr><td><code>openFlex(cDirection, cJustify, cAlignItems)</code> / <code>closeFlex()</code></td><td>Flexbox container</td></tr><tr><td><code>openGrid(cColumns, cGap)</code> / <code>closeGrid()</code></td><td>Grid container (<code>cColumns</code> is the column template, e.g. "1fr 1fr")</td></tr><tr><td><code>openTwoColumns(cLeftWidth, cRightWidth, cGap)</code> / <code>closeTwoColumns()</code></td><td>Two-column layout</td></tr><tr><td><code>addSpacer(cHeight)</code> / <code>addComment(cText)</code> / <code>addDataDiv(aAttrs, aDataAttrs)</code></td><td>Utilities</td></tr><tr><td><code>getAutoId()</code></td><td>Return a unique id string</td></tr></tbody></table></div>
+<div class="pager"><a href="api-functions.html"><small>Previous</small>Functions, CSSRule and constants</a><a class="next" href="api-components.html"><small>Next</small>HTMLWriter: components and JavaScript</a></div>
+<footer class="site">HTMLLib - HTML5 and CSS3 for Ring, made with ringdoc.</footer>
+</article>
+<aside class="toc" id="toc"></aside>
+</main>
+</body>
+</html>

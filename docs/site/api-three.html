@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HTMLWriter: Three.js and output · HTMLLib</title>
+<meta name="description" content="3D scenes with Three.js, and saving the page.">
+<link rel="stylesheet" href="assets/style.css">
+<script>window.SITE_ROOT="";</script>
+<script src="assets/search-index.js"></script>
+<script src="assets/site.js"></script>
+</head>
+<body>
+<header class="topbar">
+	<button class="iconbtn" id="menu" aria-label="Menu">☰</button>
+	<a class="brand" href="index.html"><span class="logo">H</span>HTMLLib<small>HTML5 and CSS3 for Ring</small></a>
+	<span class="spacer"></span>
+	<div class="search">
+		<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="9" r="6"/><path d="M14 14l4 4"/></svg>
+		<input id="q" type="search" placeholder="Search the docs  ( / )" autocomplete="off">
+		<div class="results" id="results"></div>
+	</div>
+	<button class="iconbtn" id="theme" aria-label="Theme">☾</button>
+</header>
+<nav class="sidebar">
+<h4>Start</h4>
+<a href="index.html">Overview</a>
+<a href="getting-started.html">Getting started</a>
+<a href="samples.html">Samples</a>
+<h4>API reference</h4>
+<a href="api-functions.html">Functions, CSSRule and constants</a>
+<a href="api-page.html">HTMLWriter: page, text and forms</a>
+<a href="api-components.html">HTMLWriter: components and JavaScript</a>
+<a href="api-bootstrap.html">HTMLWriter: Bootstrap and themes</a>
+<a href="api-three.html" class="cur">HTMLWriter: Three.js and output</a>
+</nav>
+<main>
+<article>
+<h1>HTMLWriter: Three.js and output</h1><p class="lead">3D scenes with Three.js, and saving the page.</p>
+<h3 id="threejs-3d">Three.js (3D)<a class="anchor" href="#threejs-3d">#</a></h3>
+<p>Call <code>enableThreeJS()</code>, create a scene with <code>threeJSScene(cCanvasId, aOptions)</code>, add objects, then call <code>threeJSAnimate(cCanvasId)</code> once at the end. Objects are identified by the JavaScript variable name you give them (<code>cName</code>).</p>
+<div class="tablewrap"><table><thead><tr><th>Area</th><th>Methods</th></tr></thead><tbody><tr><td>Scene</td><td><code>threeJSScene</code>, <code>threeJSAnimate</code>, <code>threeJSBackground</code>, <code>threeJSFog</code>, <code>threeJSGridHelper</code>, <code>threeJSAxesHelper</code>, <code>threeJSSkybox</code>, <code>threeJSCubeTexture</code>, <code>threeJSCubeEnvMap</code>, <code>threeJSEnvMapMesh</code></td></tr><tr><td>Meshes</td><td><code>threeJSBox</code>, <code>threeJSSphere</code>, <code>threeJSCylinder</code>, <code>threeJSPlane</code>, <code>threeJSCone</code>, <code>threeJSTorus</code>, <code>threeJSTorusKnot</code>, <code>threeJSRing</code>, <code>threeJSDodecahedron</code>, <code>threeJSIcosahedron</code>, <code>threeJSOctahedron</code>, <code>threeJSMesh</code>, <code>threeJSClone</code>, <code>threeJSGroup</code>, <code>threeJSAddToGroup</code></td></tr><tr><td>Lights and shadows</td><td><code>threeJSAmbientLight</code>, <code>threeJSDirectionalLight</code>, <code>threeJSPointLight</code>, <code>threeJSSpotLight</code>, <code>threeJSHemisphereLight</code>, <code>threeJSEnableShadows</code>, <code>threeJSShadowConfig</code>, <code>threeJSMeshShadow</code></td></tr><tr><td>Textures</td><td><code>threeJSTexture</code>, <code>threeJSTextureApply</code>, <code>threeJSTerrainTexture</code>, <code>threeJSVideoTexture</code></td></tr><tr><td>Animation</td><td><code>threeJSOnAnimate</code>, <code>threeJSAutoRotate</code>, <code>threeJSBob</code>, <code>threeJSOrbit</code>, <code>threeJSPulse</code>, <code>threeJSParticles</code></td></tr><tr><td>Interaction</td><td><code>threeJSMouseLook</code>, <code>enableOrbitControls</code> + <code>threeJSOrbitControls</code>, <code>threeJSKeyboardControls</code>, <code>threeJSCameraFollow</code>, <code>threeJSRaycast</code>, <code>threeJSHover</code>, <code>threeJSDragControls</code>, <code>threeJSCollisionCheck</code></td></tr><tr><td>HUD and games</td><td><code>threeJSOverlay</code>, <code>threeJSUpdateHUD</code>, <code>threeJSGameVar</code>, <code>threeJSRaw</code></td></tr><tr><td>Shaders</td><td><code>threeJSShaderMaterial</code>, <code>threeJSApplyShader</code>, <code>threeJSSetUniform</code>, <code>threeJSShaderMouse</code>, <code>threeJSShaderTexture</code>, presets: <code>threeJSShaderGradient</code>, <code>threeJSShaderWave</code>, <code>threeJSShaderFresnel</code>, <code>threeJSShaderNoise</code>, <code>threeJSShaderHologram</code>, <code>threeJSShaderFire</code>, <code>threeJSShaderWater</code>, <code>threeJSShaderDissolve</code>, <code>threeJSShaderShield</code></td></tr><tr><td>Post-processing</td><td><code>enablePostProcessing</code>, <code>threeJSPostProcessing</code>, <code>threeJSBloom</code>, <code>threeJSFXAA</code>, <code>threeJSFilmGrain</code>, <code>threeJSGlitchPass</code>, <code>threeJSDotScreen</code>, <code>threeJSVignette</code>, <code>threeJSCustomPass</code>, <code>threeJSPostProcessAnimate</code>, <code>enableOutlinePass</code>, <code>threeJSOutlineInit</code>, <code>threeJSOutlineObjects</code>, <code>threeJSOutlineOnHover</code>, <code>threeJSOutlineOnClick</code></td></tr><tr><td>Models</td><td><code>enableGLTFLoader</code>, <code>enableOBJLoader</code>, <code>enableMTLLoader</code>, <code>enableFBXLoader</code>, <code>enableColladaLoader</code>, <code>enableDracoDecoder</code>, <code>threeJSLoadGLTF</code>, <code>threeJSLoadOBJ</code>, <code>threeJSLoadFBX</code>, <code>threeJSLoadCollada</code>, <code>threeJSLoadingScreen</code>, <code>threeJSHideLoading</code>, <code>threeJSUpdateLoadingProgress</code></td></tr><tr><td>Model animation</td><td><code>threeJSPlayAnimation</code>, <code>threeJSStopAnimations</code>, <code>threeJSAnimationSpeed</code>, <code>threeJSPauseAnimation</code>, <code>threeJSResumeAnimation</code>, <code>threeJSAnimStateMachine</code>, <code>threeJSLoadAnimation</code>, <code>threeJSOnAnimationFinished</code>, <code>threeJSLogAnimations</code></td></tr><tr><td>Audio</td><td><code>threeJSAudioListener</code>, <code>threeJSBackgroundMusic</code>, <code>threeJSPositionalAudio</code>, <code>threeJSSoundEffect</code>, <code>threeJSSetVolume</code>, <code>threeJSTone</code>, <code>threeJSAmbientTone</code></td></tr><tr><td>Sprites, lines and geometry</td><td><code>threeJSSprite</code>, <code>threeJSTextSprite</code>, <code>threeJSLine</code>, <code>threeJSCurve</code>, <code>threeJSTube</code>, <code>threeJSExtrude</code>, <code>threeJSLathe</code>, <code>threeJSExtrudeAlongPath</code>, <code>threeJSInstancedMesh</code>, <code>threeJSInstancedColors</code>, <code>threeJSLOD</code>, <code>threeJSLODPreset</code>, <code>enableReflector</code> + <code>threeJSMirror</code></td></tr><tr><td>Terrain</td><td><code>threeJSTerrain</code>, <code>threeJSTerrainHeight</code></td></tr><tr><td>Physics (Cannon.js)</td><td><code>enablePhysics</code>, <code>threeJSPhysicsWorld</code>, <code>threeJSPhysicsBody</code>, <code>threeJSPhysicsGround</code>, <code>threeJSApplyForce</code>, <code>threeJSApplyImpulse</code>, <code>threeJSSetVelocity</code>, <code>threeJSSetAngularVelocity</code>, <code>threeJSOnCollide</code>, <code>threeJSPhysicsConstraint</code>, <code>threeJSPhysicsSpawn</code></td></tr><tr><td>Tweening (GSAP)</td><td><code>enableGSAP</code>, <code>threeJSTween</code>, <code>threeJSTweenFrom</code>, <code>threeJSTimeline</code>, <code>threeJSTimelineAdd</code>, <code>threeJSTweenRaw</code>, <code>threeJSTweenColor</code>, <code>threeJSTweenCamera</code>, <code>threeJSDelayedCall</code></td></tr><tr><td>3D text and labels</td><td><code>threeJSText</code>, <code>enableTextGeometry</code>, <code>threeJSText3D</code>, <code>threeJSText3DMulti</code>, <code>enableCSS2DRenderer</code>, <code>threeJSCSS2DInit</code>, <code>threeJSCSS2DLabel</code>, <code>threeJSCSS2DUpdate</code>, <code>threeJSCSS2DToggle</code>, <code>threeJSCSS2DBar</code>, <code>threeJSCSS2DBarUpdate</code></td></tr></tbody></table></div>
+<p>The options supported by each method are documented in the comments above the method in <code>htmlwriter.ring</code>, and the samples show them in use.</p>
+<h3 id="output">Output<a class="anchor" href="#output">#</a></h3>
+<div class="tablewrap"><table><thead><tr><th>Method</th><th>Description</th></tr></thead><tbody><tr><td><code>render()</code></td><td>Return the complete HTML document as a string</td></tr><tr><td><code>save(cFileName)</code></td><td>Write the document to a file; returns true</td></tr><tr><td><code>getContentSize()</code></td><td>Return the length of the rendered document</td></tr></tbody></table></div>
+<div class="pager"><a href="api-bootstrap.html"><small>Previous</small>HTMLWriter: Bootstrap and themes</a><span></span></div>
+<footer class="site">HTMLLib - HTML5 and CSS3 for Ring, made with ringdoc.</footer>
+</article>
+<aside class="toc" id="toc"></aside>
+</main>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HTMLWriter: components and JavaScript · HTMLLib</title>
+<meta name="description" content="UI components that need no framework, and JavaScript components.">
+<link rel="stylesheet" href="assets/style.css">
+<script>window.SITE_ROOT="";</script>
+<script src="assets/search-index.js"></script>
+<script src="assets/site.js"></script>
+</head>
+<body>
+<header class="topbar">
+	<button class="iconbtn" id="menu" aria-label="Menu">☰</button>
+	<a class="brand" href="index.html"><span class="logo">H</span>HTMLLib<small>HTML5 and CSS3 for Ring</small></a>
+	<span class="spacer"></span>
+	<div class="search">
+		<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="9" r="6"/><path d="M14 14l4 4"/></svg>
+		<input id="q" type="search" placeholder="Search the docs  ( / )" autocomplete="off">
+		<div class="results" id="results"></div>
+	</div>
+	<button class="iconbtn" id="theme" aria-label="Theme">☾</button>
+</header>
+<nav class="sidebar">
+<h4>Start</h4>
+<a href="index.html">Overview</a>
+<a href="getting-started.html">Getting started</a>
+<a href="samples.html">Samples</a>
+<h4>API reference</h4>
+<a href="api-functions.html">Functions, CSSRule and constants</a>
+<a href="api-page.html">HTMLWriter: page, text and forms</a>
+<a href="api-components.html" class="cur">HTMLWriter: components and JavaScript</a>
+<a href="api-bootstrap.html">HTMLWriter: Bootstrap and themes</a>
+<a href="api-three.html">HTMLWriter: Three.js and output</a>
+</nav>
+<main>
+<article>
+<h1>HTMLWriter: components and JavaScript</h1><p class="lead">UI components that need no framework, and JavaScript components.</p>
+<h3 id="ui-components-no-framework-required">UI Components (no framework required)<a class="anchor" href="#ui-components-no-framework-required">#</a></h3>
+<div class="tablewrap"><table><thead><tr><th>Method</th><th>Description</th></tr></thead><tbody><tr><td><code>addNavbar(cBrand, aItems, aOptions)</code></td><td>Navigation bar from <code>[text, href]</code> pairs</td></tr><tr><td><code>addCard(cTitle, cBody, aOptions)</code></td><td>Card</td></tr><tr><td><code>addAlert(cMessage, cType)</code></td><td>Alert ("info", "success", "warning", "danger")</td></tr><tr><td><code>addBadge(cText, cBGColor, cTextColor)</code></td><td>Badge</td></tr><tr><td><code>addProgressBar(nPercent, cColor, cHeight)</code></td><td>Progress bar</td></tr><tr><td><code>addBreadcrumbs(aItems)</code></td><td>Breadcrumbs from <code>[text, href]</code> pairs</td></tr><tr><td><code>addPagination(nCurrentPage, nTotalPages, cBaseURL)</code></td><td>Pagination</td></tr><tr><td><code>addAccordion(aItems)</code></td><td>Accordion using <code>&lt;details&gt;</code></td></tr><tr><td><code>addTabs(cTabId, aTabs)</code></td><td>CSS-only tabs from <code>[title, html]</code> pairs</td></tr><tr><td><code>addModal(cID, cTitle, cBody)</code> / <code>addModalButton(cText, cModalId, aAttrs)</code></td><td>CSS-only modal</td></tr><tr><td><code>addTooltip(cText, cTipText)</code></td><td>CSS-only tooltip</td></tr><tr><td><code>setRTL()</code>, <code>addRTLParagraph(cText)</code>, <code>addBidiText(cText)</code>, <code>openRTLDiv(aAttrs)</code>, <code>closeRTLDiv()</code></td><td>RTL / Arabic support</td></tr></tbody></table></div>
+<h3 id="javascript">JavaScript<a class="anchor" href="#javascript">#</a></h3>
+<div class="tablewrap"><table><thead><tr><th>Method</th><th>Description</th></tr></thead><tbody><tr><td><code>addInlineScript(cJS)</code></td><td>Script at the current position</td></tr><tr><td><code>addDeferScript(cSrc)</code> / <code>addAsyncScript(cSrc)</code></td><td>External script with <code>defer</code> / <code>async</code></td></tr><tr><td><code>addModuleScript(cJS)</code> / <code>addModuleScriptSrc(cSrc)</code></td><td>ES module</td></tr><tr><td><code>addNoScript(cHTML)</code></td><td><code>&lt;noscript&gt;</code> fallback</td></tr><tr><td><code>addClickButton(cText, cJSCode, aOptions)</code></td><td>Button with <code>onclick</code></td></tr><tr><td><code>addEventElement(cTag, cContent, cEvent, cJSCode, aAttrs)</code></td><td>Element with any event handler</td></tr><tr><td><code>addElementById</code>, <code>addDivById</code>, <code>openDivById</code>, <code>openDivByIdClass</code>, <code>openDivByClass</code>, <code>addJSPlaceholder</code></td><td>Elements targeted by JavaScript</td></tr><tr><td><code>addJSCounter(cID, cLabel, cStartVal, aOptions)</code></td><td>Counter with buttons</td></tr><tr><td><code>addJSToggle(cButtonText, cContentId, cContentHTML, aOptions)</code></td><td>Show/hide content</td></tr><tr><td><code>addJSTabs(cTabId, aTabs)</code></td><td>JavaScript tabs</td></tr><tr><td><code>addJSSlideshow(cID, aImages, aOptions)</code></td><td>Image slideshow</td></tr><tr><td><code>addJSCountdown(cID, cTargetDate, aOptions)</code></td><td>Countdown timer</td></tr><tr><td><code>addJSTypingEffect(cID, cText, aOptions)</code></td><td>Typing animation</td></tr><tr><td><code>addJSScrollProgress(aOptions)</code></td><td>Scroll progress bar</td></tr><tr><td><code>addJSDarkModeToggle(aOptions)</code></td><td>Dark mode toggle</td></tr><tr><td><code>addJSSmoothScroll()</code> / <code>addJSBackToTop(aOptions)</code></td><td>Scrolling helpers</td></tr><tr><td><code>addJSFormValidation(cFormId, aRules)</code> / <code>addJSCharCounter(cInputId, nMaxChars)</code></td><td>Form helpers</td></tr><tr><td><code>addJSFilterList(cID, aItems, aOptions)</code></td><td>Searchable list</td></tr><tr><td><code>addJSSortableTable(cID, aData, aOptions)</code></td><td>Sortable table</td></tr><tr><td><code>addJSCopyButton(cText, cContentToCopy, aOptions)</code></td><td>Copy to clipboard</td></tr><tr><td><code>addJSTooltip(cText, cTipText, aOptions)</code></td><td>JavaScript tooltip</td></tr><tr><td><code>addJSNotification(aOptions)</code></td><td>Toast notification</td></tr><tr><td><code>addJSCollapsible(cTitle, cContentHTML, aOptions)</code></td><td>Collapsible section</td></tr><tr><td><code>addJSAnimatedNumber(cID, cTargetNumber, aOptions)</code></td><td>Animated number</td></tr><tr><td><code>enableChartJS()</code> / <code>addJSChart(cID, cChartType, aLabels, aDatasets, aOptions)</code></td><td>Chart.js charts (bar, line, pie, doughnut, ...)</td></tr></tbody></table></div>
+<div class="pager"><a href="api-page.html"><small>Previous</small>HTMLWriter: page, text and forms</a><a class="next" href="api-bootstrap.html"><small>Next</small>HTMLWriter: Bootstrap and themes</a></div>
+<footer class="site">HTMLLib - HTML5 and CSS3 for Ring, made with ringdoc.</footer>
+</article>
+<aside class="toc" id="toc"></aside>
+</main>
+</body>
+</html>

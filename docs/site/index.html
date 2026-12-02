@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Overview · HTMLLib</title>
+<meta name="description" content="Build HTML5 and CSS3 pages from Ring, with JavaScript components, Bootstrap, Chart.js and Three.js.">
+<link rel="stylesheet" href="assets/style.css">
+<script>window.SITE_ROOT="";</script>
+<script src="assets/search-index.js"></script>
+<script src="assets/site.js"></script>
+</head>
+<body>
+<header class="topbar">
+	<button class="iconbtn" id="menu" aria-label="Menu">☰</button>
+	<a class="brand" href="index.html"><span class="logo">H</span>HTMLLib<small>HTML5 and CSS3 for Ring</small></a>
+	<span class="spacer"></span>
+	<div class="search">
+		<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="9" r="6"/><path d="M14 14l4 4"/></svg>
+		<input id="q" type="search" placeholder="Search the docs  ( / )" autocomplete="off">
+		<div class="results" id="results"></div>
+	</div>
+	<button class="iconbtn" id="theme" aria-label="Theme">☾</button>
+</header>
+<nav class="sidebar">
+<h4>Start</h4>
+<a href="index.html" class="cur">Overview</a>
+<a href="getting-started.html">Getting started</a>
+<a href="samples.html">Samples</a>
+<h4>API reference</h4>
+<a href="api-functions.html">Functions, CSSRule and constants</a>
+<a href="api-page.html">HTMLWriter: page, text and forms</a>
+<a href="api-components.html">HTMLWriter: components and JavaScript</a>
+<a href="api-bootstrap.html">HTMLWriter: Bootstrap and themes</a>
+<a href="api-three.html">HTMLWriter: Three.js and output</a>
+</nav>
+<main>
+<article>
+
+<h2 id="introduction">Introduction<a class="anchor" href="#introduction">#</a></h2>
+<p>HTMLLib is a pure Ring library for generating HTML5/CSS3 web pages.</p>
+<p>It requires no external dependencies and works on Windows, Linux, and macOS.</p>
+<p>The generated pages can optionally use JavaScript components, Bootstrap 5, Chart.js and Three.js (loaded from CDNs by the generated page).</p>
+<h2 id="features">Features<a class="anchor" href="#features">#</a></h2>
+<ul><li>Build complete HTML5 documents with the <code>HTMLWriter</code> class</li><li>Document settings: title, language, direction, charset, meta tags, Open Graph, favicon</li><li>Text elements: headings, paragraphs, spans, links, images, figures, code blocks</li><li>Lists, definition lists, and tables (simple, styled, raw)</li><li>Forms with all input types, selects, checkboxes, radio buttons, fieldsets</li><li>Audio, video and iframes</li><li>Semantic containers (header, nav, main, section, article, aside, footer)</li><li>CSS rules, CSS variables, media queries, keyframe animations</li><li>Flexbox and Grid layout helpers</li><li>UI components: navbar, cards, alerts, badges, progress bars, breadcrumbs, pagination, accordion, tabs, modals, tooltips</li><li>RTL/Arabic text support</li><li>JavaScript components: counters, toggles, tabs, slideshows, countdowns, typing effect, dark mode, notifications, sortable tables, form validation, Chart.js charts</li><li>Bootstrap 5, Bootstrap Icons, Font Awesome and Highlight.js integration</li><li>Built-in themes: professional, elegant, modern, dark, nature, arabic</li><li>Landing page components: hero, feature grid, stats bar, timeline, pricing table, testimonials, gallery</li><li>Three.js 3D scenes: meshes, lights, textures, animations, particles, shaders, post-processing, model loading (GLTF, OBJ, FBX, Collada), physics (Cannon.js), tweening (GSAP), 3D text, terrain, audio</li><li>Save to <code>.html</code> file</li></ul>
+<h2 id="where-to-go-next">Where to go next<a class="anchor" href="#where-to-go-next">#</a></h2>
+<ul><li><a href="getting-started.html">Getting started</a>: install, the first pages and the conventions of the library.</li><li><a href="samples.html">Samples</a>: the 89 programs of the package.</li><li>API reference: <a href="api-functions.html">Functions, CSSRule and constants</a>, <a href="api-page.html">page, text and forms</a>, <a href="api-components.html">components and JavaScript</a>, <a href="api-bootstrap.html">Bootstrap and themes</a>, <a href="api-three.html">Three.js and output</a>.</li></ul>
+<h2 id="license">License<a class="anchor" href="#license">#</a></h2>
+<p>MIT License.</p>
+<div class="pager"><span></span><a class="next" href="getting-started.html"><small>Next</small>Getting started</a></div>
+<footer class="site">HTMLLib - HTML5 and CSS3 for Ring, made with ringdoc.</footer>
+</article>
+<aside class="toc" id="toc"></aside>
+</main>
+</body>
+</html>
